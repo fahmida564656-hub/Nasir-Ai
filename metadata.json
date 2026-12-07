@@ -1,0 +1,6 @@
+{
+  "name": "NASIR AI",
+  "description": "Start Small. Think Big. Invent the Future. Your Intelligent Digital Human Assistant with 3D Avatar, Live Voice & Video, Multimodal Analysis, Web Search, and AI Studios.",
+  "requestFramePermissions": ["camera", "microphone", "display-capture"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

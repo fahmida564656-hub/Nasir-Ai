@@ -1,0 +1,138 @@
+{
+  "users": {
+    "guest_s_mx9t7h87_em28td7r": {
+      "userId": "guest_s_mx9t7h87_em28td7r",
+      "email": "",
+      "displayName": "Guest Session",
+      "plan": "free",
+      "dateKey": "2026-12-05",
+      "chatMessages": 0,
+      "voiceMinutes": 0,
+      "fileUploads": 0,
+      "webSearches": 0,
+      "studioActions": 0,
+      "totalBytesStored": 0,
+      "lastActiveAt": 1796438680575
+    },
+    "guest_s_mx9t7vea_j4gntxus": {
+      "userId": "guest_s_mx9t7vea_j4gntxus",
+      "email": "",
+      "displayName": "Guest Session",
+      "plan": "free",
+      "dateKey": "2026-12-05",
+      "chatMessages": 0,
+      "voiceMinutes": 0,
+      "fileUploads": 0,
+      "webSearches": 0,
+      "studioActions": 0,
+      "totalBytesStored": 0,
+      "lastActiveAt": 1796438698944
+    },
+    "guest_s_mx9t8srk_btu41jr0": {
+      "userId": "guest_s_mx9t8srk_btu41jr0",
+      "email": "",
+      "displayName": "Guest Session",
+      "plan": "free",
+      "dateKey": "2026-12-05",
+      "chatMessages": 0,
+      "voiceMinutes": 0,
+      "fileUploads": 0,
+      "webSearches": 0,
+      "studioActions": 0,
+      "totalBytesStored": 0,
+      "lastActiveAt": 1796438742182
+    },
+    "guest_s_mx9tc09o_dq1njv0z": {
+      "userId": "guest_s_mx9tc09o_dq1njv0z",
+      "email": "",
+      "displayName": "Guest Session",
+      "plan": "free",
+      "dateKey": "2026-12-05",
+      "chatMessages": 0,
+      "voiceMinutes": 0,
+      "fileUploads": 0,
+      "webSearches": 0,
+      "studioActions": 0,
+      "totalBytesStored": 0,
+      "lastActiveAt": 1796438891875
+    },
+    "guest_bench_baseline": {
+      "userId": "guest_bench_baseline",
+      "email": "",
+      "displayName": "Guest Session",
+      "plan": "free",
+      "dateKey": "2026-12-05",
+      "chatMessages": 2,
+      "voiceMinutes": 0,
+      "fileUploads": 1,
+      "webSearches": 0,
+      "studioActions": 0,
+      "totalBytesStored": 133,
+      "lastActiveAt": 1796439845089
+    },
+    "guest_12ca17b49af22894": {
+      "userId": "guest_12ca17b49af22894",
+      "email": "",
+      "displayName": "Guest Session",
+      "plan": "free",
+      "dateKey": "2026-12-05",
+      "chatMessages": 5,
+      "voiceMinutes": 0,
+      "fileUploads": 1,
+      "webSearches": 2,
+      "studioActions": 0,
+      "totalBytesStored": 324,
+      "lastActiveAt": 1796440461658
+    },
+    "guest_s_mx9u82nf_5njeuvl2": {
+      "userId": "guest_s_mx9u82nf_5njeuvl2",
+      "email": "",
+      "displayName": "Guest Session",
+      "plan": "free",
+      "dateKey": "2026-12-05",
+      "chatMessages": 2,
+      "voiceMinutes": 0,
+      "fileUploads": 0,
+      "webSearches": 0,
+      "studioActions": 0,
+      "totalBytesStored": 0,
+      "lastActiveAt": 1796440429311
+    },
+    "guest_s_mxcxb7y6_f4k4kdfp": {
+      "userId": "guest_s_mxcxb7y6_f4k4kdfp",
+      "email": "",
+      "displayName": "Guest Session",
+      "plan": "free",
+      "dateKey": "2026-12-07",
+      "chatMessages": 0,
+      "voiceMinutes": 0,
+      "fileUploads": 0,
+      "webSearches": 0,
+      "studioActions": 0,
+      "totalBytesStored": 0,
+      "lastActiveAt": 1796626972172
+    }
+  },
+  "errors": [
+    {
+      "id": "err_1796440462085_612eu",
+      "route": "/api/search",
+      "message": "This feature requires a billing-enabled (paid tier) GEMINI_API_KEY or has reached its API quota. Configure a billing-enabled key in Settings > Secrets.",
+      "createdAt": 1796440462085
+    },
+    {
+      "id": "err_1796440371020_qzafl",
+      "route": "/api/search",
+      "message": "This feature requires a billing-enabled (paid tier) GEMINI_API_KEY or has reached its API quota. Configure a billing-enabled key in Settings > Secrets.",
+      "createdAt": 1796440371020
+    }
+  ],
+  "features": {
+    "webSearchEnabled": true,
+    "voiceCallEnabled": true,
+    "videoCallEnabled": true,
+    "imageStudioEnabled": true,
+    "videoStudioEnabled": true,
+    "codingStudioEnabled": true
+  }
+}
